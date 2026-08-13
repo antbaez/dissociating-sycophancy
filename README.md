@@ -70,4 +70,16 @@ sycophancy-mech/
 └── requirements.txt
 ```
 
+## Citation
+
+Paper: [Dissociating the Internal Representations of Sycophancy in LLMs](https://arxiv.org/abs/2607.07003)
+
+```bibtex
+@article{baez2026dissociating,
+  title={Dissociating the Internal Representations of Sycophancy in LLMs},
+  author={Baez, Anthony and Karny, Sheer and Pataranutaporn, Pat},
+  journal={arXiv preprint arXiv:2607.07003},
+  year={2026}
+}
+```
 
