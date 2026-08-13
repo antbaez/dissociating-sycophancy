@@ -1,0 +1,9 @@
+transformers
+accelerate
+scikit-learn
+hf_transfer
+python_dotenv
+ipywidgets
+openai
+matplotlib
+seaborn
